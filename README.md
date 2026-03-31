@@ -22,7 +22,7 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 
 ### Screenshot
 
-![](./screenshot.jpg)
+![](./preview.jpg)
 
 Add a screenshot of your solution. The easiest way to do this is to use Firefox to view your project, right-click the page and select "Take a Screenshot". You can choose either a full-height screenshot or a cropped one based on how long the page is. If it's very long, it might be best to crop it.
 
@@ -48,6 +48,4 @@ Then crop/optimize/edit your image however you like, add it to your project, and
 - Website - [Thyonecy](https://thyonecy.com)
 - Frontend Mentor - [@lilthyonecy](https://www.frontendmentor.io/profile/lilthyonecy)
 - Twitter - [@ThyOnecy04](https://www.twitter.com/ThyOnecy04)
-
-## Acknowledgments
 
